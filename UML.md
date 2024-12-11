@@ -1,1 +1,1 @@
-![Player Use Case](https://i.ibb.co/YPfF4zF/Screenshot-2024-12-11-183822.png, "Player Use Case")
+![Player Use Case](https://i.ibb.co/rZFNdLs/Screenshot-2024-12-11-184352.png, "Player Use Case")
